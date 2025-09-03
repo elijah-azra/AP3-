@@ -1,0 +1,10 @@
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/DijkstraLib.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/DijkstraAPP.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/stationTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/stepTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/minHeapTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/graphTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/generalTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/stepgenTest.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/edit_cache.dir
+C:/Users/Elija/Desktop/work/AP3/build/CMakeFiles/rebuild_cache.dir

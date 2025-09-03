@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\generalTest.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\generalTest.dir/objects.a @CMakeFiles\generalTest.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\generalTest.dir/objects.a -Wl,--no-whole-archive -o generalTest.exe -Wl,--out-implib,libgeneralTest.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\generalTest.dir\linkLibs.rsp

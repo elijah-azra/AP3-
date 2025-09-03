@@ -1,0 +1,101 @@
+DISCLAIMER: test files are heavily chatgpt assisted (test cases described then generated and asjusted accordingly).
+
+Changes to image in this folder:
+algorithm was originally intended to reach a destination instead of describing every route and distance, so steps is now paths and std::vector<std:vector<Step*>> as type.
+
+station:
+Coordinates is currently replaced with 2 variables "x" and "y" as opposed to the coordinates int array in the UML.
+This can also be noted in an array (or vector) of 2 ints or a struct with all coordinates.
+Because this is project is in R^2, it is logged like this for clarity.
+For any space R^n, this same method can be used as long as the new axis is added to the Station class(or removed for R^1).
+For any space C^n, I highly recommend making a struct for better manageability.
+
+step construction:
+steps are plotted automatically when a station is put in the system
+
+car step:
+can go anywhere from any station
+travel speed coefficient: 1
+always available
+
+train step:
+available stations selected by shortest distance station for every 60 degree angle interval
+travel speed coefficient: 2
+always available
+
+plane step:
+can only travel to furthest away station
+travel speed coefficient: 3
+always available
+
+weight calculation:
+weight = sqr(dx^2 + dy^2) * travel_type
+dx = abs(x_to - x_from)
+dy = abs(y_to - y_from)
+
+step construction psuedocode:
+normalized_angle -> function that takes angle between 2 vectors, normalized to S[i]
+distance(x, y) -> distance between x and y in int
+S = vector of all stations
+i = 0
+k = len(S)
+while i<k:
+    steps = []
+    train_steps = []
+    j = i+1
+    max = S[i]
+    max_distance = 0
+    while j<k:
+        // plane step
+        if distance(S[i], S[j]) > max_distance:
+            max_distance = S[j].distance
+            max = S[j]
+
+        // train step
+        step_added -> False
+        for step in train_steps:
+            if normalized_angle(S[j], step) < 30 degrees:
+                if S[j].distance < step.distance:
+                    step -> S[j].step(train)
+                    step_added -> True
+                    break
+                else:
+                    step_added -> True
+                    break
+        if !step_added:
+            add S[j].step(train) to train_steps
+
+        // car step
+        add S[j].step(car) to steps
+
+        j = j+1
+
+    add max.step(plane) to steps
+    add train_steps to steps
+
+    S[i].steps -> steps
+    i = i+1
+
+|~ reference function
+function Dijkstra(Graph, source): // sourced from https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm 
+    
+    for each vertex v in Graph.Vertices: //1
+        dist[v] ← INFINITY
+        prev[v] ← UNDEFINED
+        add v to Q
+    dist[source] ← 0
+    
+    while Q is not empty: // 2
+        u ← vertex in Q with minimum dist[u]
+        Q.remove(u)
+        
+        for each arc (u, v) in Q: // 3
+            alt ← dist[u] + Graph.Edges(u, v)
+            if alt < dist[v]: // 4
+                dist[v] ← alt
+                prev[v] ← u
+
+    return dist[], prev[]
+
+
+

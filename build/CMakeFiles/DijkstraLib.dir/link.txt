@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libDijkstraLib.a CMakeFiles/DijkstraLib.dir/src/station.cpp.obj CMakeFiles/DijkstraLib.dir/src/step.cpp.obj CMakeFiles/DijkstraLib.dir/src/graph.cpp.obj CMakeFiles/DijkstraLib.dir/src/general.cpp.obj CMakeFiles/DijkstraLib.dir/src/data_structures.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libDijkstraLib.a

@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\minHeapTest.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\minHeapTest.dir/objects.a @CMakeFiles\minHeapTest.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\minHeapTest.dir/objects.a -Wl,--no-whole-archive -o minHeapTest.exe -Wl,--out-implib,libminHeapTest.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\minHeapTest.dir\linkLibs.rsp

@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.28"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ap_3_dijkstra_s_algoritme_elijah_azra",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "DijkstraAPP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DijkstraAPP-Debug-5e6995152ee89a764cb5.json",
+					"name" : "DijkstraAPP",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DijkstraLib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DijkstraLib-Debug-e80a8e5d0ee16f24330d.json",
+					"name" : "DijkstraLib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generalTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generalTest-Debug-d23eee562d0330fea9d3.json",
+					"name" : "generalTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graphTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graphTest-Debug-c8625fd599fe3fca96ee.json",
+					"name" : "graphTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "minHeapTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-minHeapTest-Debug-35ce171205d0cebabe0a.json",
+					"name" : "minHeapTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stationTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stationTest-Debug-54ca4ec82c3d92823248.json",
+					"name" : "stationTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stepTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stepTest-Debug-8591bbb2c166e7ad9998.json",
+					"name" : "stepTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "stepgenTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-stepgenTest-Debug-d75bcdb068ef4c87991a.json",
+					"name" : "stepgenTest",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Elija/Desktop/work/AP3/build",
+		"source" : "C:/Users/Elija/Desktop/work/AP3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

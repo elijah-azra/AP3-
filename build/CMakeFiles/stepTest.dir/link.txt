@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\stepTest.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\stepTest.dir/objects.a @CMakeFiles\stepTest.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\stepTest.dir/objects.a -Wl,--no-whole-archive -o stepTest.exe -Wl,--out-implib,libstepTest.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\stepTest.dir\linkLibs.rsp

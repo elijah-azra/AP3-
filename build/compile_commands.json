@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraLib.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraLib.dir\\src\\station.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\src\\station.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/src/station.cpp",
+  "output": "CMakeFiles/DijkstraLib.dir/src/station.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraLib.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraLib.dir\\src\\step.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\src\\step.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/src/step.cpp",
+  "output": "CMakeFiles/DijkstraLib.dir/src/step.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraLib.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraLib.dir\\src\\graph.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\src\\graph.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/src/graph.cpp",
+  "output": "CMakeFiles/DijkstraLib.dir/src/graph.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraLib.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraLib.dir\\src\\general.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\src\\general.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/src/general.cpp",
+  "output": "CMakeFiles/DijkstraLib.dir/src/general.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraLib.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraLib.dir\\src\\data_structures.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\src\\data_structures.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/src/data_structures.cpp",
+  "output": "CMakeFiles/DijkstraLib.dir/src/data_structures.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DijkstraAPP.dir/includes_CXX.rsp -g -o CMakeFiles\\DijkstraAPP.dir\\main.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\main.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/main.cpp",
+  "output": "CMakeFiles/DijkstraAPP.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/stationTest.dir/includes_CXX.rsp -g -o CMakeFiles\\stationTest.dir\\tests\\stationTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\stationTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/stationTest.cpp",
+  "output": "CMakeFiles/stationTest.dir/tests/stationTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/stepTest.dir/includes_CXX.rsp -g -o CMakeFiles\\stepTest.dir\\tests\\stepTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\stepTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/stepTest.cpp",
+  "output": "CMakeFiles/stepTest.dir/tests/stepTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/minHeapTest.dir/includes_CXX.rsp -g -o CMakeFiles\\minHeapTest.dir\\tests\\minHeapTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\minHeapTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/minHeapTest.cpp",
+  "output": "CMakeFiles/minHeapTest.dir/tests/minHeapTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/graphTest.dir/includes_CXX.rsp -g -o CMakeFiles\\graphTest.dir\\tests\\graphTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\graphTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/graphTest.cpp",
+  "output": "CMakeFiles/graphTest.dir/tests/graphTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/generalTest.dir/includes_CXX.rsp -g -o CMakeFiles\\generalTest.dir\\tests\\generalTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\generalTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/generalTest.cpp",
+  "output": "CMakeFiles/generalTest.dir/tests/generalTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Elija/Desktop/work/AP3/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/stepgenTest.dir/includes_CXX.rsp -g -o CMakeFiles\\stepgenTest.dir\\tests\\stepgenTest.cpp.obj -c C:\\Users\\Elija\\Desktop\\work\\AP3\\tests\\stepgenTest.cpp",
+  "file": "C:/Users/Elija/Desktop/work/AP3/tests/stepgenTest.cpp",
+  "output": "CMakeFiles/stepgenTest.dir/tests/stepgenTest.cpp.obj"
+}
+]

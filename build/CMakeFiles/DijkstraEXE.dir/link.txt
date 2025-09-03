@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\DijkstraEXE.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\DijkstraEXE.dir/objects.a @CMakeFiles\DijkstraEXE.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\DijkstraEXE.dir/objects.a -Wl,--no-whole-archive -o DijkstraEXE.exe -Wl,--out-implib,libDijkstraEXE.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\DijkstraEXE.dir\linkLibs.rsp
